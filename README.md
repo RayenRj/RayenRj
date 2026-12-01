@@ -171,15 +171,14 @@ I believe that becoming a good engineer is a continuous process. I'm focused on 
 ## Let's Connect!
 
 I'm always open to learning from other developers, collaborating on interesting projects, and exchanging ideas.
-<!--
+
 \<div align="center">
 
 
 
-\ Add your LinkedIn and portfolio links here when ready
+\<!-- Add your LinkedIn and portfolio links here when ready -->
 
 \<br/>
--->
 
 \<img src="[https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,20&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=gradient\&customColorList=6,12,20\&height=120\&section=footer)" width="100%"/>
 
