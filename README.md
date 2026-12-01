@@ -142,31 +142,6 @@ I believe that becoming a good engineer is a continuous process. I'm focused on 
 
 ---
 
-## GitHub Analytics
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=RayenRj&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Stats"/>
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RayenRj&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
-
-<br/>
-
-<img width="90%" src="https://streak-stats.demolab.com?user=RayenRj&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
-
-</div>
-
----
-
-## Beyond the Code
-
-- Exploring new technologies and development tools.
-- Learning how real-world software systems are designed.
-- Improving my problem-solving and engineering mindset.
-- Experimenting with Linux and open-source tools.
-
----
-
 ## Let's Connect!
 
 I'm always open to learning from other developers, collaborating on interesting projects, and exchanging ideas.
